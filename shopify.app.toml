@@ -20,7 +20,7 @@ api_version = "2027-01"
   uri = "/webhooks/compliance"
 
 [access_scopes]
-scopes = "read_products"
+scopes = "write_products"
 
 [auth]
 redirect_urls = [
